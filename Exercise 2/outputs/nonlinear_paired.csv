@@ -1,0 +1,13 @@
+nonlinear,linear_reference,mean_diff_mpe_points,std_diff,splits_nonlinear_better,n_splits
+Random forest,Single best feature,-1.4659956786727055,1.82637729532321,15,20
+Gradient boosting,Single best feature,-2.1723081950771324,1.8667703996020129,17,20
+SVR (RBF kernel),Single best feature,-1.4219571258773545,4.701880748483385,17,20
+Neural network (MLP),Single best feature,-1.8228809592962514,4.089186940243607,14,20
+Random forest,Full (all features),-1.9279530130926124,2.7941926792790257,17,20
+Gradient boosting,Full (all features),-2.634265529497039,2.487703291419929,17,20
+SVR (RBF kernel),Full (all features),-1.8839144602972617,2.5770416668364913,16,20
+Neural network (MLP),Full (all features),-2.2848382937161587,2.955496231320881,16,20
+Random forest,Capacity + voltage + efficiency,-1.332466345280658,1.9928785978968477,15,20
+Gradient boosting,Capacity + voltage + efficiency,-2.038778861685085,1.5168433234244068,18,20
+SVR (RBF kernel),Capacity + voltage + efficiency,-1.288427792485307,3.3648210378929337,15,20
+Neural network (MLP),Capacity + voltage + efficiency,-1.6893516259042038,2.9767520451180003,15,20

@@ -18,7 +18,7 @@ dist/
 *.tmp
 
 # Third-party paper (copyrighted, not redistributable)
-Intro/Zou et al.*
+**/intro/Zou et al.*
 
 # Claude Code
 .claude/
@@ -33,3 +33,6 @@ desktop.ini
 # Secrets
 .env
 .env.*
+
+# Exercise 2: original scripts, superseded by the notebook (local copy only)
+Exercise 2/_original_scripts/

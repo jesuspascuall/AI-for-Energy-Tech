@@ -1,0 +1,41 @@
+model,cutoff,mean_diff_vs_100,std_diff,splits_within_tolerance,n_splits,within_tolerance_on_average
+Baseline (training mean),10,0.0,0.0,20,20,True
+Baseline (training mean),20,0.0,0.0,20,20,True
+Baseline (training mean),30,0.0,0.0,20,20,True
+Baseline (training mean),40,0.0,0.0,20,20,True
+Baseline (training mean),50,0.0,0.0,20,20,True
+Baseline (training mean),60,0.0,0.0,20,20,True
+Baseline (training mean),80,0.0,0.0,20,20,True
+Baseline (training mean),100,0.0,0.0,20,20,True
+Capacity + voltage + efficiency,10,9.733775977863214,6.920852452806962,1,20,False
+Capacity + voltage + efficiency,20,6.419833214185476,4.527398980661898,1,20,False
+Capacity + voltage + efficiency,30,2.286746496976054,2.3052695329374133,8,20,False
+Capacity + voltage + efficiency,40,2.5340352265639874,2.422620372766617,8,20,False
+Capacity + voltage + efficiency,50,1.541961926491295,1.8800361987955838,11,20,True
+Capacity + voltage + efficiency,60,-0.3988006461486213,2.3903845127756838,16,20,True
+Capacity + voltage + efficiency,80,0.3318605375279409,2.770464244974912,17,20,True
+Capacity + voltage + efficiency,100,0.0,0.0,20,20,True
+Capacity only,10,1.1610153534156917,6.1727253491663525,10,20,True
+Capacity only,20,0.08217536895371902,8.700863074504388,10,20,True
+Capacity only,30,-1.5417517510349703,6.306989431840624,10,20,True
+Capacity only,40,-1.3416127020872273,5.752402847698619,12,20,True
+Capacity only,50,-0.2659631159250447,4.255597987268857,12,20,True
+Capacity only,60,1.21419480449399,5.4983753809597795,9,20,True
+Capacity only,80,1.1926574672576018,4.262075848772306,14,20,True
+Capacity only,100,0.0,0.0,20,20,True
+Full (all features),10,6.202180694435592,6.282206695174294,3,20,False
+Full (all features),20,3.6870637174176997,5.205485532722388,4,20,False
+Full (all features),30,2.2658132509017572,3.180480022508388,9,20,False
+Full (all features),40,1.993283805004601,3.056186474738083,9,20,True
+Full (all features),50,1.6613484846865714,2.555335944895388,9,20,True
+Full (all features),60,-0.5559359710251158,3.065180353255144,16,20,True
+Full (all features),80,-0.2812636293859806,1.7089197349088534,18,20,True
+Full (all features),100,0.0,0.0,20,20,True
+Single best feature,10,13.164367785040843,7.4790280467034345,0,20,False
+Single best feature,20,11.326587079455354,7.164414947769668,0,20,False
+Single best feature,30,10.44891110300711,7.117470353899516,0,20,False
+Single best feature,40,9.607713318896504,6.857329415252183,0,20,False
+Single best feature,50,5.024890914291952,4.04570397826846,3,20,False
+Single best feature,60,1.5954971281032049,5.2343121632630485,16,20,True
+Single best feature,80,1.9316175609611244,2.7165051237604056,15,20,True
+Single best feature,100,0.0,0.0,20,20,True
